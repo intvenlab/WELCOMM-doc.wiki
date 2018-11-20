@@ -1,0 +1,1 @@
+How to verify score from final assessment keys provided. This would only need to be performed if user was not able to submit keys ( bad internet) 
