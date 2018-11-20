@@ -1,0 +1,1 @@
+Add certificate credentials to an existing user. 
