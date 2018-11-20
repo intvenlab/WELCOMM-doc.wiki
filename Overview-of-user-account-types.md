@@ -1,0 +1,5 @@
+The WELCOMM course uses two different categories of accounts, and thus two different types of credentials.
+
+**USB User**: This is the account used to access the course content, and there are two levels: Registered users and Guest users.  These accounts are created by the user within the WELCOMM software.  Registered users must enter a License Key when creating their user account.  Guest users are not allowed to access any of the exams within the WELCOMM course.
+
+**Final Assessment/Credential User**: This account is used to access the final assessment.  The credentials, consisting of an ID and  are created by the course administrator and sent to the user.  In order for a user to attempt the final assessment, they must complete the entire course (so must be a licensed USB user), then enter their credentials.
