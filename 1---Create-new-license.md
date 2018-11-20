@@ -7,4 +7,7 @@ These instructions describe how to generate a license key.
 5. Click Submit.
 
 This license key can now be provided to a customer, with which they can create "Licensed Users".
+
+You can review all license keys, see how many seats have been used, as well as change the allowed number of seats, in the "Manage Licenses" tab.
+
 ![](https://github.com/intvenlab/WELCOMM-doc/blob/master/createLicense.png)
