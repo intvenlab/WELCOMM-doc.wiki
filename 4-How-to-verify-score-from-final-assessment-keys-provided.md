@@ -2,10 +2,11 @@ How to verify score from final assessment keys provided.
 If a user completes the final assessment and does not upload the results directly, but instead sends them e.g. via email, this method is used to calculate the score.
 
 The user is instructed to send:
-a. Test Answer Key
-b. Test Question Key
-c. Assessment User ID
+* a. Test Answer Key
+* b. Test Question Key
+* c. Assessment User ID
 
+Do the following to calculate the user's score:
 1. From the course administration home page, navigate to the user's row.
 2. Ensure the Credentials match the Assessment User ID provided by the user.
 3. Click the "Go" button under the "Get Score" column.
